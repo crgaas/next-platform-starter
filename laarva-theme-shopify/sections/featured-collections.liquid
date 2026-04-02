@@ -1,0 +1,44 @@
+<div class="featured-collections">
+  <div class="container">
+    <h2 class="section-heading">{{ section.settings.title }}</h2>
+    <div class="collections-grid">
+      {% for block in section.blocks %}
+        {% assign collection = collections[block.settings.collection] %}
+        {% if collection %}
+          <div class="collection-card">
+            <a href="{{ collection.url }}">
+              {% if collection.image %}
+                <img src="{{ collection.image | img_url: '600x' }}" alt="{{ collection.title }}" loading="lazy">
+              {% elsif collection.products.first.featured_image %}
+                <img src="{{ collection.products.first.featured_image | img_url: '600x' }}" alt="{{ collection.title }}" loading="lazy">
+              {% endif %}
+              <div class="collection-card__overlay">
+                <h3 class="collection-card__title">{{ collection.title }}</h3>
+                <span class="collection-card__count">{{ collection.products_count }} productos</span>
+              </div>
+            </a>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Colecciones Destacadas",
+  "settings": [
+    {"type": "text", "id": "title", "label": "Título", "default": "Nuestras Colecciones"}
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Colección",
+      "settings": [
+        {"type": "collection", "id": "collection", "label": "Colección"}
+      ]
+    }
+  ],
+  "presets": [{"name": "Colecciones Destacadas"}]
+}
+{% endschema %}

@@ -1,0 +1,34 @@
+<div class="product-card" itemscope itemtype="http://schema.org/Product">
+  <a href="{{ product.url }}" class="product-card__link">
+    <div class="product-card__image-wrapper">
+      {% if product.featured_image %}
+        <img 
+          src="{{ product.featured_image | img_url: '600x' }}" 
+          alt="{{ product.featured_image.alt | escape }}"
+          loading="lazy"
+          width="600"
+          height="750"
+          class="product-card__image">
+      {% endif %}
+      {% if product.compare_at_price > product.price %}
+        <span class="product-card__badge product-card__badge--sale">{{ 'products.general.sale_price' | t }}</span>
+      {% endif %}
+      {% unless product.available %}
+        <span class="product-card__badge product-card__badge--sold-out">{{ 'products.product.sold_out' | t }}</span>
+      {% endunless %}
+    </div>
+    <div class="product-card__info">
+      <h3 class="product-card__title" itemprop="name">{{ product.title }}</h3>
+      <div class="product-card__vendor">{{ product.vendor }}</div>
+      <div class="product-card__price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+        <meta itemprop="priceCurrency" content="{{ cart.currency.iso_code }}">
+        {% if product.compare_at_price > product.price %}
+          <span class="product-card__price--compare">{{ product.compare_at_price | money }}</span>
+        {% endif %}
+        <span class="product-card__price--current{% if product.compare_at_price > product.price %} product-card__price--sale{% endif %}" itemprop="price" content="{{ product.price | divided_by: 100.00 }}">
+          {{ product.price | money }}
+        </span>
+      </div>
+    </div>
+  </a>
+</div>

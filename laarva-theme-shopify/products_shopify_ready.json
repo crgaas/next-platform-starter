@@ -1,0 +1,1563 @@
+{
+  "products": {
+    "POLOS_POLOS Modelo 1_Laarva": {
+      "title": "POLOS Modelo 1",
+      "vendor": "Laarva",
+      "product_type": "POLOS",
+      "price": 37.5,
+      "compare_at_price": null,
+      "sku": "POL-001",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "polos_polos_modelo_1_0.JPG",
+        "polos_polos_modelo_1_1.JPG"
+      ],
+      "description": "Polo premium de corte moderno y tejido de alta calidad. Diseñado para ofrecer comodidad y estilo en cualquier situación. Su confección cuidada y acabados perfectos lo convierten en una pieza versátil para tu armario, ideal tanto para looks casuales elegantes como para ocasiones más formales.\n\n**Características:**\n• 100% algodón peinado\n• Cuello reforzado\n• Costuras dobles\n• Diseño slim fit\n\n**Cuidados:**\nLavado a máquina 30°C. No usar lejía. Planchar a temperatura media.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "POLOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 37.5,
+          "sku": "POL-001",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_MARKETING_Laarva": {
+      "title": "MARKETING",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-002",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_marketing_2.jpg",
+        "corbatas_marketing_3.jpg",
+        "corbatas_marketing_9.jpg",
+        "corbatas_marketing_65.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-002",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul Trenzado Web_Laarva": {
+      "title": "Azul Trenzado Web",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-003",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_trenzado_web_4.png"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-003",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul lunares blancos_Laarva": {
+      "title": "Azul lunares blancos",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-004",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_lunares_blancos_5.jpg",
+        "corbatas_azul_lunares_blancos_6.jpg",
+        "corbatas_azul_lunares_blancos_79.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-004",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul lunares rojos_Charles Flames": {
+      "title": "Azul lunares rojos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-005",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_lunares_rojos_7.jpg",
+        "corbatas_azul_lunares_rojos_8.jpg",
+        "corbatas_azul_lunares_rojos_17.jpg",
+        "corbatas_azul_lunares_rojos_60.jpg",
+        "corbatas_azul_lunares_rojos_94.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-005",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul lunares azul claro_Laarva": {
+      "title": "Azul lunares azul claro",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-006",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_lunares_azul_claro_10.jpg",
+        "corbatas_azul_lunares_azul_claro_49.jpg",
+        "corbatas_azul_lunares_azul_claro_50.jpg",
+        "corbatas_azul_lunares_azul_claro_78.jpg",
+        "corbatas_azul_lunares_azul_claro_104.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-006",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "PACKS CORBATAS_PACKS CORBATAS Modelo 1_Laarva": {
+      "title": "PACKS CORBATAS Modelo 1",
+      "vendor": "Laarva",
+      "product_type": "PACKS CORBATAS",
+      "price": 39.5,
+      "compare_at_price": null,
+      "sku": "PAC-007",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "packs_corbatas_packs_corbatas_modelo_1_11.png",
+        "packs_corbatas_packs_corbatas_modelo_1_12.png"
+      ],
+      "description": "Pack exclusivo de corbatas seleccionadas especialmente para combinar entre sí. Perfectas para renovar tu armario con estilo y versatilidad. Cada corbata mantiene la máxima calidad en materiales y confección que caracteriza a la marca.\n\n**Características:**\n• Múltiples diseños coordinados\n• 100% seda de alta calidad\n• Estuche de presentación\n• Ahorro vs compra individual\n\n**Cuidados:**\nLimpieza en seco profesional recomendada para cada corbata.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "PACKS CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 39.5,
+          "sku": "PAC-007",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "GEMELOS_GEMELOS Modelo 1_Laarva": {
+      "title": "GEMELOS Modelo 1",
+      "vendor": "Laarva",
+      "product_type": "GEMELOS",
+      "price": 25.0,
+      "compare_at_price": null,
+      "sku": "GEM-008",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.15,
+      "weight_unit": "kg",
+      "images": [
+        "gemelos_gemelos_modelo_1_13.JPG"
+      ],
+      "description": "Gemelos de diseño sofisticado que añaden el toque final perfecto a tu look formal. Elaborados con materiales de primera calidad y acabado impecable. Un accesorio esencial para el hombre que atiende a cada detalle de su imagen.\n\n**Características:**\n• Acabado premium\n• Sistema de cierre robusto\n• Presentación en estuche\n• Resistente al desgaste\n\n**Cuidados:**\nLimpiar con paño suave. Guardar en su estuche original.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "GEMELOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 25.0,
+          "sku": "GEM-008",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul Rombos web_Laarva": {
+      "title": "Azul Rombos web",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-009",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_rombos_web_14.png"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-009",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_CORBATAS Modelo 7_Charles Flames": {
+      "title": "CORBATAS Modelo 7",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-010",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_corbatas_modelo_7_15.png"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-010",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Verde lisa_Charles Flames": {
+      "title": "Verde lisa",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-011",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_verde_lisa_16.jpg",
+        "corbatas_verde_lisa_20.jpg",
+        "corbatas_verde_lisa_83.jpg",
+        "corbatas_verde_lisa_84.jpg",
+        "corbatas_verde_lisa_85.jpg",
+        "corbatas_verde_lisa_96.jpg",
+        "corbatas_verde_lisa_97.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-011",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul puntos rojos_Charles Flames": {
+      "title": "Azul puntos rojos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-012",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_puntos_rojos_18.jpg",
+        "corbatas_azul_puntos_rojos_19.jpg",
+        "corbatas_azul_puntos_rojos_42.jpg",
+        "corbatas_azul_puntos_rojos_87.jpg",
+        "corbatas_azul_puntos_rojos_108.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-012",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul oscuro puntos grana_Laarva": {
+      "title": "Azul oscuro puntos grana",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-013",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_oscuro_puntos_grana_21.jpg",
+        "corbatas_azul_oscuro_puntos_grana_38.jpg",
+        "corbatas_azul_oscuro_puntos_grana_39.jpg",
+        "corbatas_azul_oscuro_puntos_grana_111.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-013",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul con lunares rosas_Laarva": {
+      "title": "Azul con lunares rosas",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-014",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_con_lunares_rosas_22.jpg",
+        "corbatas_azul_con_lunares_rosas_23.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-014",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "RELOJES_RELOJES Modelo 1_Laarva": {
+      "title": "RELOJES Modelo 1",
+      "vendor": "Laarva",
+      "product_type": "RELOJES",
+      "price": 80.0,
+      "compare_at_price": null,
+      "sku": "REL-015",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "relojes_relojes_modelo_1_24.JPG",
+        "relojes_relojes_modelo_1_25.JPG",
+        "relojes_relojes_modelo_1_26.jpg"
+      ],
+      "description": "Reloj artesanal de madera natural, donde la elegancia se encuentra con la sostenibilidad. Cada pieza es única, con vetas y tonos naturales que hacen de este reloj una joya distintiva. Mecanismo de cuarzo japonés de alta precisión. Perfecto para el hombre consciente que valora el diseño único y la artesanía de calidad.\n\n**Características:**\n• Madera natural 100%\n• Mecanismo cuarzo japonés\n• Resistente a salpicaduras\n• Correa ajustable\n• Garantía 2 años\n\n**Cuidados:**\nEvitar contacto prolongado con agua. Limpiar con paño suave. No exponer a temperaturas extremas.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "RELOJES",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 80.0,
+          "sku": "REL-015",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Verde puntos blancos_Charles Flames": {
+      "title": "Verde puntos blancos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-016",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_verde_puntos_blancos_27.jpg",
+        "corbatas_verde_puntos_blancos_28.jpg",
+        "corbatas_verde_puntos_blancos_29.jpg",
+        "corbatas_verde_puntos_blancos_31.jpg",
+        "corbatas_verde_puntos_blancos_40.jpg",
+        "corbatas_verde_puntos_blancos_41.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-016",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "POLOS_POLOS Modelo 2_Laarva": {
+      "title": "POLOS Modelo 2",
+      "vendor": "Laarva",
+      "product_type": "POLOS",
+      "price": 37.5,
+      "compare_at_price": null,
+      "sku": "POL-017",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "polos_polos_modelo_2_30.jpg"
+      ],
+      "description": "Polo premium de corte moderno y tejido de alta calidad. Diseñado para ofrecer comodidad y estilo en cualquier situación. Su confección cuidada y acabados perfectos lo convierten en una pieza versátil para tu armario, ideal tanto para looks casuales elegantes como para ocasiones más formales.\n\n**Características:**\n• 100% algodón peinado\n• Cuello reforzado\n• Costuras dobles\n• Diseño slim fit\n\n**Cuidados:**\nLavado a máquina 30°C. No usar lejía. Planchar a temperatura media.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "POLOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 37.5,
+          "sku": "POL-017",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "RELOJES_RELOJES Modelo 2_Laarva": {
+      "title": "RELOJES Modelo 2",
+      "vendor": "Laarva",
+      "product_type": "RELOJES",
+      "price": 80.0,
+      "compare_at_price": null,
+      "sku": "REL-018",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "relojes_relojes_modelo_2_32.JPG",
+        "relojes_relojes_modelo_2_33.JPG",
+        "relojes_relojes_modelo_2_34.JPG",
+        "relojes_relojes_modelo_2_35.JPG"
+      ],
+      "description": "Reloj artesanal de madera natural, donde la elegancia se encuentra con la sostenibilidad. Cada pieza es única, con vetas y tonos naturales que hacen de este reloj una joya distintiva. Mecanismo de cuarzo japonés de alta precisión. Perfecto para el hombre consciente que valora el diseño único y la artesanía de calidad.\n\n**Características:**\n• Madera natural 100%\n• Mecanismo cuarzo japonés\n• Resistente a salpicaduras\n• Correa ajustable\n• Garantía 2 años\n\n**Cuidados:**\nEvitar contacto prolongado con agua. Limpiar con paño suave. No exponer a temperaturas extremas.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "RELOJES",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 80.0,
+          "sku": "REL-018",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul lunares azul claro_Charles Flames": {
+      "title": "Azul lunares azul claro",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-019",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_lunares_azul_claro_36.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-019",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul lunares blancos_Charles Flames": {
+      "title": "Azul lunares blancos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-020",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_lunares_blancos_37.jpg",
+        "corbatas_azul_lunares_blancos_73.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-020",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "POLOS_POLOS Modelo 3_Laarva": {
+      "title": "POLOS Modelo 3",
+      "vendor": "Laarva",
+      "product_type": "POLOS",
+      "price": 37.5,
+      "compare_at_price": null,
+      "sku": "POL-021",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "polos_polos_modelo_3_43.JPG",
+        "polos_polos_modelo_3_44.JPG",
+        "polos_polos_modelo_3_45.JPG"
+      ],
+      "description": "Polo premium de corte moderno y tejido de alta calidad. Diseñado para ofrecer comodidad y estilo en cualquier situación. Su confección cuidada y acabados perfectos lo convierten en una pieza versátil para tu armario, ideal tanto para looks casuales elegantes como para ocasiones más formales.\n\n**Características:**\n• 100% algodón peinado\n• Cuello reforzado\n• Costuras dobles\n• Diseño slim fit\n\n**Cuidados:**\nLavado a máquina 30°C. No usar lejía. Planchar a temperatura media.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "POLOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 37.5,
+          "sku": "POL-021",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_NO POR AHORA - Azul puntos naranjas y blancos_Charles Flames": {
+      "title": "NO POR AHORA - Azul puntos naranjas y blancos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-022",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_no_por_ahora___azul_puntos_nar_46.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_89.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_90.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_91.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_107.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-022",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Todas_Charles Flames": {
+      "title": "Todas",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-023",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_todas_47.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-023",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "GEMELOS_GEMELOS Modelo 2_Laarva": {
+      "title": "GEMELOS Modelo 2",
+      "vendor": "Laarva",
+      "product_type": "GEMELOS",
+      "price": 25.0,
+      "compare_at_price": null,
+      "sku": "GEM-024",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.15,
+      "weight_unit": "kg",
+      "images": [
+        "gemelos_gemelos_modelo_2_48.JPG"
+      ],
+      "description": "Gemelos de diseño sofisticado que añaden el toque final perfecto a tu look formal. Elaborados con materiales de primera calidad y acabado impecable. Un accesorio esencial para el hombre que atiende a cada detalle de su imagen.\n\n**Características:**\n• Acabado premium\n• Sistema de cierre robusto\n• Presentación en estuche\n• Resistente al desgaste\n\n**Cuidados:**\nLimpiar con paño suave. Guardar en su estuche original.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "GEMELOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 25.0,
+          "sku": "GEM-024",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "PACKS CORBATAS_PACKS CORBATAS Modelo 2_Laarva": {
+      "title": "PACKS CORBATAS Modelo 2",
+      "vendor": "Laarva",
+      "product_type": "PACKS CORBATAS",
+      "price": 39.5,
+      "compare_at_price": null,
+      "sku": "PAC-025",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "packs_corbatas_packs_corbatas_modelo_2_51.png",
+        "packs_corbatas_packs_corbatas_modelo_2_52.png",
+        "packs_corbatas_packs_corbatas_modelo_2_53.png",
+        "packs_corbatas_packs_corbatas_modelo_2_54.png",
+        "packs_corbatas_packs_corbatas_modelo_2_55.png",
+        "packs_corbatas_packs_corbatas_modelo_2_56.png",
+        "packs_corbatas_packs_corbatas_modelo_2_57.png",
+        "packs_corbatas_packs_corbatas_modelo_2_58.png"
+      ],
+      "description": "Pack exclusivo de corbatas seleccionadas especialmente para combinar entre sí. Perfectas para renovar tu armario con estilo y versatilidad. Cada corbata mantiene la máxima calidad en materiales y confección que caracteriza a la marca.\n\n**Características:**\n• Múltiples diseños coordinados\n• 100% seda de alta calidad\n• Estuche de presentación\n• Ahorro vs compra individual\n\n**Cuidados:**\nLimpieza en seco profesional recomendada para cada corbata.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "PACKS CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 39.5,
+          "sku": "PAC-025",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Verde puntos amarillos_Charles Flames": {
+      "title": "Verde puntos amarillos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-026",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_verde_puntos_amarillos_59.jpg",
+        "corbatas_verde_puntos_amarillos_88.jpg",
+        "corbatas_verde_puntos_amarillos_92.jpg",
+        "corbatas_verde_puntos_amarillos_93.jpg",
+        "corbatas_verde_puntos_amarillos_106.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-026",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul oscuro puntos grana_Charles Flames": {
+      "title": "Azul oscuro puntos grana",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-027",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_oscuro_puntos_grana_61.jpg",
+        "corbatas_azul_oscuro_puntos_grana_66.jpg",
+        "corbatas_azul_oscuro_puntos_grana_80.jpg",
+        "corbatas_azul_oscuro_puntos_grana_81.jpg",
+        "corbatas_azul_oscuro_puntos_grana_86.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-027",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "RELOJES_RELOJES Modelo 3_Laarva": {
+      "title": "RELOJES Modelo 3",
+      "vendor": "Laarva",
+      "product_type": "RELOJES",
+      "price": 80.0,
+      "compare_at_price": null,
+      "sku": "REL-028",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "relojes_relojes_modelo_3_62.JPG",
+        "relojes_relojes_modelo_3_63.JPG",
+        "relojes_relojes_modelo_3_64.JPG"
+      ],
+      "description": "Reloj artesanal de madera natural, donde la elegancia se encuentra con la sostenibilidad. Cada pieza es única, con vetas y tonos naturales que hacen de este reloj una joya distintiva. Mecanismo de cuarzo japonés de alta precisión. Perfecto para el hombre consciente que valora el diseño único y la artesanía de calidad.\n\n**Características:**\n• Madera natural 100%\n• Mecanismo cuarzo japonés\n• Resistente a salpicaduras\n• Correa ajustable\n• Garantía 2 años\n\n**Cuidados:**\nEvitar contacto prolongado con agua. Limpiar con paño suave. No exponer a temperaturas extremas.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "RELOJES",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 80.0,
+          "sku": "REL-028",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul puntos blancos_Charles Flames": {
+      "title": "Azul puntos blancos",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-029",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_puntos_blancos_67.jpg",
+        "corbatas_azul_puntos_blancos_68.jpg",
+        "corbatas_azul_puntos_blancos_103.jpg",
+        "corbatas_azul_puntos_blancos_109.jpg",
+        "corbatas_azul_puntos_blancos_110.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-029",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "RELOJES_RELOJES Modelo 4_Laarva": {
+      "title": "RELOJES Modelo 4",
+      "vendor": "Laarva",
+      "product_type": "RELOJES",
+      "price": 80.0,
+      "compare_at_price": null,
+      "sku": "REL-030",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "relojes_relojes_modelo_4_69.JPG",
+        "relojes_relojes_modelo_4_70.JPG",
+        "relojes_relojes_modelo_4_71.JPG",
+        "relojes_relojes_modelo_4_72.JPG"
+      ],
+      "description": "Reloj artesanal de madera natural, donde la elegancia se encuentra con la sostenibilidad. Cada pieza es única, con vetas y tonos naturales que hacen de este reloj una joya distintiva. Mecanismo de cuarzo japonés de alta precisión. Perfecto para el hombre consciente que valora el diseño único y la artesanía de calidad.\n\n**Características:**\n• Madera natural 100%\n• Mecanismo cuarzo japonés\n• Resistente a salpicaduras\n• Correa ajustable\n• Garantía 2 años\n\n**Cuidados:**\nEvitar contacto prolongado con agua. Limpiar con paño suave. No exponer a temperaturas extremas.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "RELOJES",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 80.0,
+          "sku": "REL-030",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CINTURONES_CINTURONES Modelo 1_Laarva": {
+      "title": "CINTURONES Modelo 1",
+      "vendor": "Laarva",
+      "product_type": "CINTURONES",
+      "price": 22.0,
+      "compare_at_price": null,
+      "sku": "CIN-031",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "cinturones_cinturones_modelo_1_74.png",
+        "cinturones_cinturones_modelo_1_75.jpg",
+        "cinturones_cinturones_modelo_1_76.jpeg",
+        "cinturones_cinturones_modelo_1_77.png"
+      ],
+      "description": "Cinturón de cuero genuino con hebilla de diseño elegante. Confeccionado artesanalmente con piel de primera calidad que mejora con el tiempo. Un complemento versátil e imprescindible que combina funcionalidad y estilo refinado.\n\n**Características:**\n• Cuero genuino 100%\n• Hebilla metálica resistente\n• Ancho 3.5cm\n• Ajustable\n\n**Cuidados:**\nLimpiar con productos específicos para cuero. Evitar humedad excesiva.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CINTURONES",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 22.0,
+          "sku": "CIN-031",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_CORBATAS Modelo 20_Charles Flames": {
+      "title": "CORBATAS Modelo 20",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-032",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_corbatas_modelo_20_82.png"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-032",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "GEMELOS_GEMELOS Modelo 3_Laarva": {
+      "title": "GEMELOS Modelo 3",
+      "vendor": "Laarva",
+      "product_type": "GEMELOS",
+      "price": 25.0,
+      "compare_at_price": null,
+      "sku": "GEM-033",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.15,
+      "weight_unit": "kg",
+      "images": [
+        "gemelos_gemelos_modelo_3_95.JPG"
+      ],
+      "description": "Gemelos de diseño sofisticado que añaden el toque final perfecto a tu look formal. Elaborados con materiales de primera calidad y acabado impecable. Un accesorio esencial para el hombre que atiende a cada detalle de su imagen.\n\n**Características:**\n• Acabado premium\n• Sistema de cierre robusto\n• Presentación en estuche\n• Resistente al desgaste\n\n**Cuidados:**\nLimpiar con paño suave. Guardar en su estuche original.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "GEMELOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 25.0,
+          "sku": "GEM-033",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul con lunares rosas_Charles Flames": {
+      "title": "Azul con lunares rosas",
+      "vendor": "Charles Flames",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-034",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_con_lunares_rosas_98.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Charles Flames\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Charles Flames",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-034",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "RELOJES_RELOJES Modelo 5_Laarva": {
+      "title": "RELOJES Modelo 5",
+      "vendor": "Laarva",
+      "product_type": "RELOJES",
+      "price": 80.0,
+      "compare_at_price": null,
+      "sku": "REL-035",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "relojes_relojes_modelo_5_99.JPG",
+        "relojes_relojes_modelo_5_100.JPG",
+        "relojes_relojes_modelo_5_101.jpg",
+        "relojes_relojes_modelo_5_102.JPG"
+      ],
+      "description": "Reloj artesanal de madera natural, donde la elegancia se encuentra con la sostenibilidad. Cada pieza es única, con vetas y tonos naturales que hacen de este reloj una joya distintiva. Mecanismo de cuarzo japonés de alta precisión. Perfecto para el hombre consciente que valora el diseño único y la artesanía de calidad.\n\n**Características:**\n• Madera natural 100%\n• Mecanismo cuarzo japonés\n• Resistente a salpicaduras\n• Correa ajustable\n• Garantía 2 años\n\n**Cuidados:**\nEvitar contacto prolongado con agua. Limpiar con paño suave. No exponer a temperaturas extremas.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "RELOJES",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 80.0,
+          "sku": "REL-035",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "POLOS_POLOS Modelo 4_Laarva": {
+      "title": "POLOS Modelo 4",
+      "vendor": "Laarva",
+      "product_type": "POLOS",
+      "price": 37.5,
+      "compare_at_price": null,
+      "sku": "POL-036",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.3,
+      "weight_unit": "kg",
+      "images": [
+        "polos_polos_modelo_4_105.jpg"
+      ],
+      "description": "Polo premium de corte moderno y tejido de alta calidad. Diseñado para ofrecer comodidad y estilo en cualquier situación. Su confección cuidada y acabados perfectos lo convierten en una pieza versátil para tu armario, ideal tanto para looks casuales elegantes como para ocasiones más formales.\n\n**Características:**\n• 100% algodón peinado\n• Cuello reforzado\n• Costuras dobles\n• Diseño slim fit\n\n**Cuidados:**\nLavado a máquina 30°C. No usar lejía. Planchar a temperatura media.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "POLOS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 37.5,
+          "sku": "POL-036",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.3,
+          "weight_unit": "kg"
+        }
+      ]
+    },
+    "CORBATAS_Azul Celexte con cuadrados Blancos_Laarva": {
+      "title": "Azul Celexte con cuadrados Blancos",
+      "vendor": "Laarva",
+      "product_type": "CORBATAS",
+      "price": 32.5,
+      "compare_at_price": null,
+      "sku": "COR-037",
+      "barcode": "",
+      "inventory_quantity": 50,
+      "inventory_policy": "deny",
+      "fulfillment_service": "manual",
+      "requires_shipping": true,
+      "taxable": true,
+      "weight": 0.2,
+      "weight_unit": "kg",
+      "images": [
+        "corbatas_azul_celexte_con_cuadrados_bla_112.jpg",
+        "corbatas_azul_celexte_con_cuadrados_bla_113.jpg"
+      ],
+      "description": "Corbata de diseño elegante, confeccionada con materiales de primera calidad. Perfecta para el hombre moderno que busca distinción en cada detalle. Su acabado impecable y diseño atemporal la convierten en un complemento indispensable para cualquier ocasión formal o profesional.\n\n**Características:**\n• 100% seda de alta calidad\n• Diseño exclusivo\n• Ancho estándar 8cm\n• Largo 145cm\n\n**Cuidados:**\nLimpieza en seco profesional recomendada. Conservar colgada para mantener su forma.\n\n**Marca:** Laarva\n**Envío gratuito** en pedidos superiores a 50€.\n**Garantía de satisfacción:** Devolución fácil en 30 días.\n",
+      "tags": [
+        "CORBATAS",
+        "Laarva",
+        "premium",
+        "elegante"
+      ],
+      "published": true,
+      "variants": [
+        {
+          "title": "Default",
+          "price": 32.5,
+          "sku": "COR-037",
+          "inventory_quantity": 50,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "taxable": true,
+          "weight": 0.2,
+          "weight_unit": "kg"
+        }
+      ]
+    }
+  },
+  "total_products": 37,
+  "total_images": 114
+}

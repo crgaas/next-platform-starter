@@ -1,0 +1,93 @@
+<div class="product-page">
+  <div class="container">
+    <div class="product-main">
+      <div class="product-gallery">
+        <div class="product-gallery__main">
+          {% if product.featured_image %}
+            <img src="{{ product.featured_image | img_url: 'master' }}" alt="{{ product.title }}" id="ProductMainImage" class="product-gallery__image">
+          {% endif %}
+        </div>
+        {% if product.images.size > 1 %}
+          <div class="product-gallery__thumbnails">
+            {% for image in product.images %}
+              <button type="button" class="product-gallery__thumb{% if forloop.first %} active{% endif %}" data-image-id="{{ image.id }}">
+                <img src="{{ image | img_url: '150x' }}" alt="{{ image.alt }}">
+              </button>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+      
+      <div class="product-details">
+        <h1 class="product-title">{{ product.title }}</h1>
+        <div class="product-vendor">{{ product.vendor }}</div>
+        
+        <div class="product-price">
+          {% if product.compare_at_price > product.price %}
+            <span class="product-price__compare">{{ product.compare_at_price | money }}</span>
+          {% endif %}
+          <span class="product-price__current">{{ product.price | money }}</span>
+        </div>
+
+        {% form 'product', product, class: 'product-form' %}
+          <select name="id" class="product-variant-select">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}" {% unless variant.available %}disabled{% endunless %}>
+                {{ variant.title }} - {{ variant.price | money }}
+              </option>
+            {% endfor %}
+          </select>
+
+          <div class="product-quantity">
+            <label>{{ 'products.product.quantity' | t }}</label>
+            <input type="number" name="quantity" value="1" min="1" class="product-quantity__input">
+          </div>
+
+          <button type="submit" name="add" class="btn btn-primary btn-add-to-cart" {% unless product.available %}disabled{% endunless %}>
+            {% if product.available %}
+              {{ 'products.product.add_to_cart' | t }}
+            {% else %}
+              {{ 'products.product.sold_out' | t }}
+            {% endif %}
+          </button>
+        {% endform %}
+
+        {% if product.description != blank %}
+          <div class="product-description rte">
+            {{ product.description }}
+          </div>
+        {% endif %}
+
+        <div class="product-benefits">
+          <div class="product-benefit">
+            <span class="product-benefit__icon">🚚</span>
+            <span class="product-benefit__text">{{ 'products.product.free_shipping' | t }}</span>
+          </div>
+          <div class="product-benefit">
+            <span class="product-benefit__icon">🔄</span>
+            <span class="product-benefit__text">Devolución fácil 30 días</span>
+          </div>
+          <div class="product-benefit">
+            <span class="product-benefit__icon">🛡️</span>
+            <span class="product-benefit__text">Garantía 2 años</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {% if collection and collection.products.size > 1 %}
+      <div class="product-recommendations">
+        <h2 class="section-heading">{{ 'products.product.related_products' | t }}</h2>
+        <div class="product-grid">
+          {% for related_product in collection.products limit: 4 %}
+            {% unless related_product.id == product.id %}
+              <div class="product-grid__item">
+                {% render 'product-card', product: related_product %}
+              </div>
+            {% endunless %}
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>

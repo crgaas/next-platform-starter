@@ -1,0 +1,57 @@
+<div class="cart-page">
+  <div class="container">
+    <h1 class="cart-title">{{ 'cart.general.title' | t }}</h1>
+    
+    {% if cart.item_count > 0 %}
+      <form action="{{ routes.cart_url }}" method="post" class="cart-form">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>{{ 'cart.label.product' | t }}</th>
+              <th>{{ 'cart.label.price' | t }}</th>
+              <th>{{ 'cart.label.quantity' | t }}</th>
+              <th>{{ 'cart.label.total' | t }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in cart.items %}
+              <tr class="cart-item">
+                <td class="cart-item__product">
+                  {% if item.image %}
+                    <img src="{{ item.image | img_url: '100x' }}" alt="{{ item.title }}">
+                  {% endif %}
+                  <div>
+                    <a href="{{ item.url }}">{{ item.product.title }}</a>
+                    <div class="cart-item__variant">{{ item.variant.title }}</div>
+                  </div>
+                </td>
+                <td class="cart-item__price">{{ item.price | money }}</td>
+                <td class="cart-item__quantity">
+                  <input type="number" name="updates[]" value="{{ item.quantity }}" min="0">
+                </td>
+                <td class="cart-item__total">{{ item.line_price | money }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+
+        <div class="cart-footer">
+          <button type="submit" name="update" class="btn btn-secondary">{{ 'cart.general.update' | t }}</button>
+          <div class="cart-summary">
+            <div class="cart-summary__subtotal">
+              <span>{{ 'cart.general.subtotal' | t }}</span>
+              <span>{{ cart.total_price | money }}</span>
+            </div>
+            <p class="cart-summary__note">{{ 'cart.general.taxes_and_shipping' | t }}</p>
+            <button type="submit" name="checkout" class="btn btn-primary btn-checkout">{{ 'cart.general.checkout' | t }}</button>
+          </div>
+        </div>
+      </form>
+    {% else %}
+      <div class="cart-empty">
+        <p>{{ 'cart.general.empty' | t }}</p>
+        <a href="/collections/all" class="btn btn-primary">{{ 'general.continue_shopping' | t }}</a>
+      </div>
+    {% endif %}
+  </div>
+</div>

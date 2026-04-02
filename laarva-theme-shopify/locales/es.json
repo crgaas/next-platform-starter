@@ -1,0 +1,307 @@
+{
+  "general": {
+    "shop_name": "Laarva",
+    "currency": "EUR",
+    "search_placeholder": "Buscar productos...",
+    "search": "Buscar",
+    "cart": "Carrito",
+    "menu": "Menú",
+    "continue_shopping": "Continuar comprando",
+    "close": "Cerrar",
+    "view_all": "Ver todo",
+    "404": {
+      "title": "Página no encontrada",
+      "subtext": "Lo sentimos, la página que buscas no existe o ha sido movida."
+    },
+    "password_page": {
+      "opening_soon": "Próxima apertura",
+      "spread_the_word": "Comparte:",
+      "login_form_heading": "Entrar usando contraseña",
+      "login_form_password_label": "Contraseña",
+      "login_form_password_placeholder": "Tu contraseña",
+      "login_form_submit": "Entrar",
+      "signup_form_email_label": "Email",
+      "signup_form_submit": "Enviar",
+      "admin_link_html": "¿Eres el propietario? <a href=\"/admin\">Inicia sesión aquí</a>",
+      "powered_by_shopify_html": "Esta tienda estará disponible en {{ shopify }}"
+    },
+    "social": {
+      "share_on_facebook": "Compartir en Facebook",
+      "share_on_twitter": "Compartir en Twitter",
+      "share_on_pinterest": "Compartir en Pinterest",
+      "alt_text": {
+        "share_on_facebook": "Compartir en Facebook",
+        "share_on_twitter": "Tweet en Twitter",
+        "share_on_pinterest": "Pin en Pinterest"
+      }
+    },
+    "breadcrumbs": {
+      "home": "Inicio"
+    },
+    "meta": {
+      "tags": "Etiquetado \"{{ tags }}\"",
+      "page": "Página {{ page }}"
+    },
+    "accessibility": {
+      "skip_to_content": "Saltar al contenido",
+      "close_modal": "Cerrar modal"
+    }
+  },
+  "products": {
+    "product": {
+      "sold_out": "Agotado",
+      "unavailable": "No disponible",
+      "add_to_cart": "Añadir al carrito",
+      "adding": "Añadiendo...",
+      "added": "¡Añadido!",
+      "price": "Precio",
+      "quantity": "Cantidad",
+      "description": "Descripción",
+      "in_stock": "En stock",
+      "out_of_stock": "Sin stock",
+      "preorder": "Reserva",
+      "view_full_details": "Ver detalles completos",
+      "include_taxes": "Impuestos incluidos",
+      "shipping_policy_html": "<a href=\"{{ link }}\">Gastos de envío</a> calculados al finalizar la compra",
+      "free_shipping": "Envío gratuito en pedidos superiores a 50€",
+      "details": "Detalles",
+      "features": "Características",
+      "care_instructions": "Instrucciones de cuidado",
+      "specifications": "Especificaciones",
+      "related_products": "También te puede interesar",
+      "share": "Compartir",
+      "vendor": "Marca"
+    },
+    "general": {
+      "from_text_html": "Desde {{ price }}",
+      "sale_price": "Precio de oferta",
+      "regular_price": "Precio habitual"
+    }
+  },
+  "cart": {
+    "general": {
+      "title": "Tu carrito",
+      "remove": "Eliminar",
+      "note": "Instrucciones especiales para el pedido",
+      "subtotal": "Subtotal",
+      "taxes_and_shipping": "Impuestos y gastos de envío calculados al finalizar la compra",
+      "taxes_included_and_shipping": "Impuesto incluido y gastos de envío calculados al finalizar la compra",
+      "taxes_and_shipping_policy": "Impuestos y <a href=\"{{ link }}\">gastos de envío</a> calculados al finalizar la compra",
+      "update": "Actualizar carrito",
+      "checkout": "Finalizar pedido",
+      "empty": "Tu carrito está vacío",
+      "continue": "Continuar comprando",
+      "close_cart": "Cerrar carrito",
+      "savings_html": "Estás ahorrando {{ price }}",
+      "items_count": {
+        "one": "artículo",
+        "other": "artículos"
+      }
+    },
+    "label": {
+      "product": "Producto",
+      "price": "Precio",
+      "quantity": "Cantidad",
+      "total": "Total"
+    }
+  },
+  "collections": {
+    "general": {
+      "all_collections": "Todas las colecciones",
+      "no_matches": "Lo sentimos, no hay productos que coincidan con tu búsqueda",
+      "link_title": "Explorar nuestra colección {{ title }}",
+      "items_with_count": {
+        "one": "{{ count }} producto",
+        "other": "{{ count }} productos"
+      },
+      "all_products": "Todos los productos",
+      "view_all": "Ver todo"
+    },
+    "sorting": {
+      "title": "Ordenar por",
+      "featured": "Destacados",
+      "best_selling": "Más vendidos",
+      "az": "Alfabéticamente, A-Z",
+      "za": "Alfabéticamente, Z-A",
+      "price_ascending": "Precio: menor a mayor",
+      "price_descending": "Precio: mayor a menor",
+      "date_descending": "Fecha: nuevo a antiguo",
+      "date_ascending": "Fecha: antiguo a nuevo"
+    },
+    "filters": {
+      "title_tags": "Filtrar por",
+      "all_tags": "Todos los productos",
+      "clear_all": "Limpiar todo",
+      "from": "De",
+      "to": "A",
+      "apply": "Aplicar",
+      "clear": "Limpiar",
+      "filter": "Filtrar"
+    }
+  },
+  "contact": {
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "phone": "Teléfono",
+      "message": "Mensaje",
+      "send": "Enviar",
+      "post_success": "Gracias por contactarnos. Te responderemos lo antes posible."
+    }
+  },
+  "customer": {
+    "account": {
+      "title": "Mi cuenta",
+      "details": "Detalles de cuenta",
+      "view_addresses": "Ver direcciones",
+      "return": "Volver a detalles de cuenta"
+    },
+    "activate_account": {
+      "title": "Activar cuenta",
+      "subtext": "Crea tu contraseña para activar tu cuenta",
+      "password": "Contraseña",
+      "password_confirm": "Confirmar contraseña",
+      "submit": "Activar cuenta",
+      "cancel": "Rechazar invitación"
+    },
+    "addresses": {
+      "title": "Tus direcciones",
+      "default": "Predeterminada",
+      "add_new": "Añadir una nueva dirección",
+      "edit_address": "Editar dirección",
+      "first_name": "Nombre",
+      "last_name": "Apellidos",
+      "company": "Empresa",
+      "address1": "Dirección 1",
+      "address2": "Dirección 2",
+      "city": "Ciudad",
+      "country": "País",
+      "province": "Provincia",
+      "zip": "Código postal",
+      "phone": "Teléfono",
+      "set_default": "Establecer como dirección predeterminada",
+      "add": "Añadir dirección",
+      "update": "Actualizar dirección",
+      "cancel": "Cancelar",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "delete_confirm": "¿Estás seguro de que deseas eliminar esta dirección?"
+    },
+    "login": {
+      "title": "Iniciar sesión",
+      "email": "Email",
+      "password": "Contraseña",
+      "forgot_password": "¿Olvidaste tu contraseña?",
+      "sign_in": "Iniciar sesión",
+      "guest_title": "Continuar como invitado",
+      "guest_continue": "Continuar"
+    },
+    "orders": {
+      "title": "Historial de pedidos",
+      "order_number": "Pedido",
+      "date": "Fecha",
+      "payment_status": "Estado de pago",
+      "fulfillment_status": "Estado de envío",
+      "total": "Total",
+      "none": "Aún no has realizado ningún pedido."
+    },
+    "order": {
+      "title": "Pedido {{ name }}",
+      "date": "Realizado el {{ date }}",
+      "cancelled": "Pedido cancelado el {{ date }}",
+      "cancelled_reason": "Motivo: {{ reason }}",
+      "billing_address": "Dirección de facturación",
+      "payment_status": "Estado de pago",
+      "shipping_address": "Dirección de envío",
+      "fulfillment_status": "Estado de envío",
+      "discount": "Descuento",
+      "shipping": "Envío",
+      "tax": "Impuesto",
+      "product": "Producto",
+      "sku": "SKU",
+      "price": "Precio",
+      "quantity": "Cantidad",
+      "total": "Total",
+      "subtotal": "Subtotal",
+      "track_shipment": "Seguir envío"
+    },
+    "recover_password": {
+      "title": "Restablecer tu contraseña",
+      "email": "Email",
+      "submit": "Enviar",
+      "cancel": "Cancelar",
+      "subtext": "Te enviaremos un email para restablecer tu contraseña",
+      "success": "Te hemos enviado un email con un enlace para actualizar tu contraseña"
+    },
+    "reset_password": {
+      "title": "Restablecer contraseña de cuenta",
+      "subtext": "Introduce una nueva contraseña para {{ email }}",
+      "password": "Contraseña",
+      "password_confirm": "Confirmar contraseña",
+      "submit": "Restablecer contraseña"
+    },
+    "register": {
+      "title": "Crear cuenta",
+      "first_name": "Nombre",
+      "last_name": "Apellidos",
+      "email": "Email",
+      "password": "Contraseña",
+      "submit": "Crear",
+      "have_account": "¿Ya tienes una cuenta?"
+    }
+  },
+  "homepage": {
+    "sections": {
+      "frontpage_title": "Colección de la portada",
+      "featured_title": "Colecciones destacadas",
+      "news_title": "Últimas noticias"
+    }
+  },
+  "layout": {
+    "header": {
+      "menu": "Menú",
+      "cart": "Carrito",
+      "search": "Buscar",
+      "account": "Cuenta"
+    },
+    "footer": {
+      "social_title": "Síguenos",
+      "newsletter_title": "Suscríbete a nuestro newsletter",
+      "newsletter_email": "Tu email",
+      "newsletter_submit": "Suscribirse",
+      "accepted_payments": "Métodos de pago aceptados"
+    }
+  },
+  "newsletter": {
+    "label": "Email",
+    "success": "¡Gracias por suscribirte!",
+    "button_label": "Suscribirse"
+  },
+  "blogs": {
+    "article": {
+      "author_on_date_html": "Publicado por {{ author }} el {{ date }}",
+      "older_post": "Artículo anterior",
+      "newer_post": "Artículo siguiente",
+      "tags": "Etiquetas",
+      "comment_meta_html": "{{ author }} el {{ date }}",
+      "read_more": "Leer más"
+    },
+    "comments": {
+      "title": "Deja un comentario",
+      "name": "Nombre",
+      "email": "Email",
+      "message": "Mensaje",
+      "post": "Publicar comentario",
+      "moderated": "Ten en cuenta que los comentarios deben aprobarse antes de publicarse",
+      "success_moderated": "Tu comentario se ha publicado correctamente. Lo publicaremos en breve, ya que nuestro blog se modera",
+      "success": "¡Tu comentario se ha publicado correctamente! ¡Gracias!",
+      "with_count": {
+        "one": "{{ count }} comentario",
+        "other": "{{ count }} comentarios"
+      }
+    }
+  },
+  "date_formats": {
+    "month_day_year": "%d de %B de %Y"
+  }
+}

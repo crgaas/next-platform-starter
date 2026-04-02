@@ -1,0 +1,26 @@
+<div class="hero-banner" style="{% if section.settings.image %}background-image: url('{{ section.settings.image | img_url: '2048x' }}');{% endif %}">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">{{ section.settings.title }}</h1>
+      <p class="hero-subtitle">{{ section.settings.subtitle }}</p>
+      {% if section.settings.button_text != blank %}
+        <a href="{{ section.settings.button_link }}" class="btn btn-primary btn-hero">{{ section.settings.button_text }}</a>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Hero Banner",
+  "settings": [
+    {"type": "image_picker", "id": "image", "label": "Imagen de fondo"},
+    {"type": "text", "id": "title", "label": "Título", "default": "Accesorios Premium"},
+    {"type": "textarea", "id": "subtitle", "label": "Subtítulo", "default": "Para el hombre moderno"},
+    {"type": "text", "id": "button_text", "label": "Texto del botón", "default": "Descubrir"},
+    {"type": "url", "id": "button_link", "label": "Enlace del botón"}
+  ],
+  "presets": [{"name": "Hero Banner"}]
+}
+{% endschema %}

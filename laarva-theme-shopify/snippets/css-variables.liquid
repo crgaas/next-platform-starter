@@ -1,0 +1,14 @@
+<style>
+:root {
+  --color-primary: {{ settings.color_primary }};
+  --color-secondary: {{ settings.color_secondary }};
+  --color-text: {{ settings.color_text }};
+  --color-background: {{ settings.color_background }};
+  --color-border: {{ settings.color_border }};
+  --font-heading: {{ settings.font_heading.family }}, {{ settings.font_heading.fallback_families }};
+  --font-body: {{ settings.font_body.family }}, {{ settings.font_body.fallback_families }};
+  --font-size-base: {{ settings.font_size_base }}px;
+}
+{{ settings.font_heading | font_face: font_display: 'swap' }}
+{{ settings.font_body | font_face: font_display: 'swap' }}
+</style>

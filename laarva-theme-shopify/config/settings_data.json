@@ -1,0 +1,29 @@
+{
+  "current": {
+    "color_primary": "#1a1a1a",
+    "color_secondary": "#c9a961",
+    "color_text": "#333333",
+    "color_background": "#ffffff",
+    "color_border": "#e5e5e5",
+    "font_size_base": 16,
+    "logo_width": 180,
+    "cart_type": "drawer",
+    "cart_notes_enable": true,
+    "sections": {
+      "header": {
+        "type": "header",
+        "settings": {
+          "logo": "",
+          "menu": "main-menu"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "settings": {
+          "show_payment_icons": true,
+          "footer_text": "Accesorios premium para el hombre moderno"
+        }
+      }
+    }
+  }
+}
