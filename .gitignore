@@ -80,3 +80,8 @@ memory/test_credentials.md
 
 # Mobile development
 android-sdk/laarva-shopify-theme-completo.zip
+laarva-shopify-theme-completo.zip
+-e 
+# Environment files
+*.env
+*.env.*
