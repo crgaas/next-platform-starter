@@ -1,0 +1,39 @@
+<div class="error-404">
+  <div class="container">
+    <div class="error-content">
+      <h1 class="error-title">404</h1>
+      <h2 class="error-subtitle">{{ 'general.404.title' | t }}</h2>
+      <p class="error-text">{{ 'general.404.subtext' | t }}</p>
+      <a href="{{ routes.root_url }}" class="btn btn-primary">
+        Volver al inicio
+      </a>
+    </div>
+  </div>
+</div>
+
+<style>
+.error-404 {
+  padding: 5rem 0;
+  text-align: center;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.error-title {
+  font-size: 8rem;
+  color: var(--color-secondary);
+  margin-bottom: 1rem;
+}
+
+.error-subtitle {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.error-text {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  margin-bottom: 2rem;
+}
+</style>

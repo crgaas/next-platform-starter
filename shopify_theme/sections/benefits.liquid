@@ -1,0 +1,83 @@
+<div class="benefits-section" data-section-id="{{ section.id }}">
+  <div class="container">
+    <div class="benefits-grid">
+      {% for block in section.blocks %}
+        <div class="benefit-item" {{ block.shopify_attributes }}>
+          <div class="benefit-icon">
+            {{ block.settings.icon_svg }}
+          </div>
+          <h3 class="benefit-title">{{ block.settings.title }}</h3>
+          <p class="benefit-text">{{ block.settings.text }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Beneficios",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Beneficio",
+      "settings": [
+        {
+          "type": "html",
+          "id": "icon_svg",
+          "label": "Icono SVG",
+          "default": "<svg width=\"48\" height=\"48\" viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"24\" cy=\"24\" r=\"20\"/></svg>"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título",
+          "default": "Envío Gratuito"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Texto",
+          "default": "En pedidos superiores a 50€"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Beneficios",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "title": "Envío Gratuito",
+            "text": "En pedidos superiores a 50€"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "title": "Garantía Premium",
+            "text": "2 años de garantía en todos los productos"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "title": "Pago Seguro",
+            "text": "Transacciones 100% seguras"
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "title": "Devoluciones Fáciles",
+            "text": "30 días para devoluciones sin complicaciones"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

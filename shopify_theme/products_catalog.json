@@ -1,0 +1,416 @@
+{
+  "products": {
+    "POLOS_POLOS Modelo 1_Laarva": {
+      "name": "POLOS Modelo 1",
+      "category": "POLOS",
+      "brand": "Laarva",
+      "images": [
+        "polos_polos_modelo_1_0.JPG",
+        "polos_polos_modelo_1_1.JPG"
+      ],
+      "price": 37.5
+    },
+    "CORBATAS_MARKETING_Laarva": {
+      "name": "MARKETING",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_marketing_2.jpg",
+        "corbatas_marketing_3.jpg",
+        "corbatas_marketing_9.jpg",
+        "corbatas_marketing_65.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul Trenzado Web_Laarva": {
+      "name": "Azul Trenzado Web",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_trenzado_web_4.png"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul lunares blancos_Laarva": {
+      "name": "Azul lunares blancos",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_lunares_blancos_5.jpg",
+        "corbatas_azul_lunares_blancos_6.jpg",
+        "corbatas_azul_lunares_blancos_79.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul lunares rojos_Charles Flames": {
+      "name": "Azul lunares rojos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_lunares_rojos_7.jpg",
+        "corbatas_azul_lunares_rojos_8.jpg",
+        "corbatas_azul_lunares_rojos_17.jpg",
+        "corbatas_azul_lunares_rojos_60.jpg",
+        "corbatas_azul_lunares_rojos_94.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul lunares azul claro_Laarva": {
+      "name": "Azul lunares azul claro",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_lunares_azul_claro_10.jpg",
+        "corbatas_azul_lunares_azul_claro_49.jpg",
+        "corbatas_azul_lunares_azul_claro_50.jpg",
+        "corbatas_azul_lunares_azul_claro_78.jpg",
+        "corbatas_azul_lunares_azul_claro_104.jpg"
+      ],
+      "price": 32.5
+    },
+    "PACKS CORBATAS_PACKS CORBATAS Modelo 1_Laarva": {
+      "name": "PACKS CORBATAS Modelo 1",
+      "category": "PACKS CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "packs_corbatas_packs_corbatas_modelo_1_11.png",
+        "packs_corbatas_packs_corbatas_modelo_1_12.png"
+      ],
+      "price": 39.5
+    },
+    "GEMELOS_GEMELOS Modelo 1_Laarva": {
+      "name": "GEMELOS Modelo 1",
+      "category": "GEMELOS",
+      "brand": "Laarva",
+      "images": [
+        "gemelos_gemelos_modelo_1_13.JPG"
+      ],
+      "price": 25.0
+    },
+    "CORBATAS_Azul Rombos web_Laarva": {
+      "name": "Azul Rombos web",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_rombos_web_14.png"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_CORBATAS Modelo 7_Charles Flames": {
+      "name": "CORBATAS Modelo 7",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_corbatas_modelo_7_15.png"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Verde lisa_Charles Flames": {
+      "name": "Verde lisa",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_verde_lisa_16.jpg",
+        "corbatas_verde_lisa_20.jpg",
+        "corbatas_verde_lisa_83.jpg",
+        "corbatas_verde_lisa_84.jpg",
+        "corbatas_verde_lisa_85.jpg",
+        "corbatas_verde_lisa_96.jpg",
+        "corbatas_verde_lisa_97.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul puntos rojos_Charles Flames": {
+      "name": "Azul puntos rojos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_puntos_rojos_18.jpg",
+        "corbatas_azul_puntos_rojos_19.jpg",
+        "corbatas_azul_puntos_rojos_42.jpg",
+        "corbatas_azul_puntos_rojos_87.jpg",
+        "corbatas_azul_puntos_rojos_108.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul oscuro puntos grana_Laarva": {
+      "name": "Azul oscuro puntos grana",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_oscuro_puntos_grana_21.jpg",
+        "corbatas_azul_oscuro_puntos_grana_38.jpg",
+        "corbatas_azul_oscuro_puntos_grana_39.jpg",
+        "corbatas_azul_oscuro_puntos_grana_111.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul con lunares rosas_Laarva": {
+      "name": "Azul con lunares rosas",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_con_lunares_rosas_22.jpg",
+        "corbatas_azul_con_lunares_rosas_23.jpg"
+      ],
+      "price": 32.5
+    },
+    "RELOJES_RELOJES Modelo 1_Laarva": {
+      "name": "RELOJES Modelo 1",
+      "category": "RELOJES",
+      "brand": "Laarva",
+      "images": [
+        "relojes_relojes_modelo_1_24.JPG",
+        "relojes_relojes_modelo_1_25.JPG",
+        "relojes_relojes_modelo_1_26.jpg"
+      ],
+      "price": 80.0
+    },
+    "CORBATAS_Verde puntos blancos_Charles Flames": {
+      "name": "Verde puntos blancos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_verde_puntos_blancos_27.jpg",
+        "corbatas_verde_puntos_blancos_28.jpg",
+        "corbatas_verde_puntos_blancos_29.jpg",
+        "corbatas_verde_puntos_blancos_31.jpg",
+        "corbatas_verde_puntos_blancos_40.jpg",
+        "corbatas_verde_puntos_blancos_41.jpg"
+      ],
+      "price": 32.5
+    },
+    "POLOS_POLOS Modelo 2_Laarva": {
+      "name": "POLOS Modelo 2",
+      "category": "POLOS",
+      "brand": "Laarva",
+      "images": [
+        "polos_polos_modelo_2_30.jpg"
+      ],
+      "price": 37.5
+    },
+    "RELOJES_RELOJES Modelo 2_Laarva": {
+      "name": "RELOJES Modelo 2",
+      "category": "RELOJES",
+      "brand": "Laarva",
+      "images": [
+        "relojes_relojes_modelo_2_32.JPG",
+        "relojes_relojes_modelo_2_33.JPG",
+        "relojes_relojes_modelo_2_34.JPG",
+        "relojes_relojes_modelo_2_35.JPG"
+      ],
+      "price": 80.0
+    },
+    "CORBATAS_Azul lunares azul claro_Charles Flames": {
+      "name": "Azul lunares azul claro",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_lunares_azul_claro_36.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul lunares blancos_Charles Flames": {
+      "name": "Azul lunares blancos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_lunares_blancos_37.jpg",
+        "corbatas_azul_lunares_blancos_73.jpg"
+      ],
+      "price": 32.5
+    },
+    "POLOS_POLOS Modelo 3_Laarva": {
+      "name": "POLOS Modelo 3",
+      "category": "POLOS",
+      "brand": "Laarva",
+      "images": [
+        "polos_polos_modelo_3_43.JPG",
+        "polos_polos_modelo_3_44.JPG",
+        "polos_polos_modelo_3_45.JPG"
+      ],
+      "price": 37.5
+    },
+    "CORBATAS_NO POR AHORA - Azul puntos naranjas y blancos_Charles Flames": {
+      "name": "NO POR AHORA - Azul puntos naranjas y blancos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_no_por_ahora___azul_puntos_nar_46.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_89.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_90.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_91.jpg",
+        "corbatas_no_por_ahora___azul_puntos_nar_107.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Todas_Charles Flames": {
+      "name": "Todas",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_todas_47.jpg"
+      ],
+      "price": 32.5
+    },
+    "GEMELOS_GEMELOS Modelo 2_Laarva": {
+      "name": "GEMELOS Modelo 2",
+      "category": "GEMELOS",
+      "brand": "Laarva",
+      "images": [
+        "gemelos_gemelos_modelo_2_48.JPG"
+      ],
+      "price": 25.0
+    },
+    "PACKS CORBATAS_PACKS CORBATAS Modelo 2_Laarva": {
+      "name": "PACKS CORBATAS Modelo 2",
+      "category": "PACKS CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "packs_corbatas_packs_corbatas_modelo_2_51.png",
+        "packs_corbatas_packs_corbatas_modelo_2_52.png",
+        "packs_corbatas_packs_corbatas_modelo_2_53.png",
+        "packs_corbatas_packs_corbatas_modelo_2_54.png",
+        "packs_corbatas_packs_corbatas_modelo_2_55.png",
+        "packs_corbatas_packs_corbatas_modelo_2_56.png",
+        "packs_corbatas_packs_corbatas_modelo_2_57.png",
+        "packs_corbatas_packs_corbatas_modelo_2_58.png"
+      ],
+      "price": 39.5
+    },
+    "CORBATAS_Verde puntos amarillos_Charles Flames": {
+      "name": "Verde puntos amarillos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_verde_puntos_amarillos_59.jpg",
+        "corbatas_verde_puntos_amarillos_88.jpg",
+        "corbatas_verde_puntos_amarillos_92.jpg",
+        "corbatas_verde_puntos_amarillos_93.jpg",
+        "corbatas_verde_puntos_amarillos_106.jpg"
+      ],
+      "price": 32.5
+    },
+    "CORBATAS_Azul oscuro puntos grana_Charles Flames": {
+      "name": "Azul oscuro puntos grana",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_oscuro_puntos_grana_61.jpg",
+        "corbatas_azul_oscuro_puntos_grana_66.jpg",
+        "corbatas_azul_oscuro_puntos_grana_80.jpg",
+        "corbatas_azul_oscuro_puntos_grana_81.jpg",
+        "corbatas_azul_oscuro_puntos_grana_86.jpg"
+      ],
+      "price": 32.5
+    },
+    "RELOJES_RELOJES Modelo 3_Laarva": {
+      "name": "RELOJES Modelo 3",
+      "category": "RELOJES",
+      "brand": "Laarva",
+      "images": [
+        "relojes_relojes_modelo_3_62.JPG",
+        "relojes_relojes_modelo_3_63.JPG",
+        "relojes_relojes_modelo_3_64.JPG"
+      ],
+      "price": 80.0
+    },
+    "CORBATAS_Azul puntos blancos_Charles Flames": {
+      "name": "Azul puntos blancos",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_puntos_blancos_67.jpg",
+        "corbatas_azul_puntos_blancos_68.jpg",
+        "corbatas_azul_puntos_blancos_103.jpg",
+        "corbatas_azul_puntos_blancos_109.jpg",
+        "corbatas_azul_puntos_blancos_110.jpg"
+      ],
+      "price": 32.5
+    },
+    "RELOJES_RELOJES Modelo 4_Laarva": {
+      "name": "RELOJES Modelo 4",
+      "category": "RELOJES",
+      "brand": "Laarva",
+      "images": [
+        "relojes_relojes_modelo_4_69.JPG",
+        "relojes_relojes_modelo_4_70.JPG",
+        "relojes_relojes_modelo_4_71.JPG",
+        "relojes_relojes_modelo_4_72.JPG"
+      ],
+      "price": 80.0
+    },
+    "CINTURONES_CINTURONES Modelo 1_Laarva": {
+      "name": "CINTURONES Modelo 1",
+      "category": "CINTURONES",
+      "brand": "Laarva",
+      "images": [
+        "cinturones_cinturones_modelo_1_74.png",
+        "cinturones_cinturones_modelo_1_75.jpg",
+        "cinturones_cinturones_modelo_1_76.jpeg",
+        "cinturones_cinturones_modelo_1_77.png"
+      ],
+      "price": 22.0
+    },
+    "CORBATAS_CORBATAS Modelo 20_Charles Flames": {
+      "name": "CORBATAS Modelo 20",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_corbatas_modelo_20_82.png"
+      ],
+      "price": 32.5
+    },
+    "GEMELOS_GEMELOS Modelo 3_Laarva": {
+      "name": "GEMELOS Modelo 3",
+      "category": "GEMELOS",
+      "brand": "Laarva",
+      "images": [
+        "gemelos_gemelos_modelo_3_95.JPG"
+      ],
+      "price": 25.0
+    },
+    "CORBATAS_Azul con lunares rosas_Charles Flames": {
+      "name": "Azul con lunares rosas",
+      "category": "CORBATAS",
+      "brand": "Charles Flames",
+      "images": [
+        "corbatas_azul_con_lunares_rosas_98.jpg"
+      ],
+      "price": 32.5
+    },
+    "RELOJES_RELOJES Modelo 5_Laarva": {
+      "name": "RELOJES Modelo 5",
+      "category": "RELOJES",
+      "brand": "Laarva",
+      "images": [
+        "relojes_relojes_modelo_5_99.JPG",
+        "relojes_relojes_modelo_5_100.JPG",
+        "relojes_relojes_modelo_5_101.jpg",
+        "relojes_relojes_modelo_5_102.JPG"
+      ],
+      "price": 80.0
+    },
+    "POLOS_POLOS Modelo 4_Laarva": {
+      "name": "POLOS Modelo 4",
+      "category": "POLOS",
+      "brand": "Laarva",
+      "images": [
+        "polos_polos_modelo_4_105.jpg"
+      ],
+      "price": 37.5
+    },
+    "CORBATAS_Azul Celexte con cuadrados Blancos_Laarva": {
+      "name": "Azul Celexte con cuadrados Blancos",
+      "category": "CORBATAS",
+      "brand": "Laarva",
+      "images": [
+        "corbatas_azul_celexte_con_cuadrados_bla_112.jpg",
+        "corbatas_azul_celexte_con_cuadrados_bla_113.jpg"
+      ],
+      "price": 32.5
+    }
+  },
+  "total_products": 37,
+  "total_images": 114
+}

@@ -1,0 +1,443 @@
+/* LAARVA PREMIUM - Custom Styles & Product Page */
+
+/* Product Template Styles
+   ========================================================================== */
+.product-template {
+  padding: 4rem 0;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 5rem;
+}
+
+.product-image-main {
+  position: relative;
+  padding-top: 125%;
+  background-color: var(--color-background-light);
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.product-image-main img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-image-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 0.75rem;
+}
+
+.product-thumb {
+  position: relative;
+  padding-top: 100%;
+  cursor: pointer;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: var(--transition);
+}
+
+.product-thumb.active {
+  border-color: var(--color-primary);
+}
+
+.product-thumb img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  position: sticky;
+  top: 100px;
+}
+
+.product-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.product-price {
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.price--on-sale {
+  color: #e74c3c;
+}
+
+.price-compare {
+  font-size: 1.25rem;
+  color: var(--color-text-light);
+  text-decoration: line-through;
+}
+
+.product-description {
+  margin-bottom: 2rem;
+  line-height: 1.8;
+  color: var(--color-text);
+}
+
+.product-form {
+  margin-bottom: 2rem;
+}
+
+.product-select {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 2px solid var(--color-border);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.product-quantity {
+  margin-bottom: 1.5rem;
+}
+
+.product-quantity label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.quantity-input {
+  width: 100px;
+  padding: 0.75rem;
+  border: 2px solid var(--color-border);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.btn-add-to-cart {
+  width: 100%;
+  padding: 1.25rem;
+  font-size: 1.1rem;
+}
+
+.product-features {
+  border-top: 1px solid var(--color-border);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+.product-feature {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background-color: var(--color-background-light);
+}
+
+.product-feature svg {
+  flex-shrink: 0;
+  color: var(--color-secondary);
+}
+
+.related-products {
+  margin-top: 5rem;
+}
+
+/* Collection Template
+   ========================================================================== */
+.collection-template {
+  padding: 3rem 0;
+}
+
+.collection-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.collection-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.collection-description {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--color-text-light);
+}
+
+.collection-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.collection-count {
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+
+.collection-sort {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.collection-sort-select {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--color-border);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+/* Benefits Section
+   ========================================================================== */
+.benefits-section {
+  padding: 5rem 0;
+  background-color: var(--color-background-light);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+}
+
+.benefit-item {
+  text-align: center;
+}
+
+.benefit-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+.benefit-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.benefit-text {
+  color: var(--color-text-light);
+}
+
+/* Brand Story
+   ========================================================================== */
+.brand-story-section {
+  padding: 5rem 0;
+}
+
+.brand-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.brand-story__text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.brand-story__image {
+  position: relative;
+  padding-top: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.brand-story__image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Newsletter
+   ========================================================================== */
+.newsletter-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, var(--color-primary) 0%, #2c2c2c 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.newsletter-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.newsletter-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.newsletter-form__wrapper {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.newsletter-form__input {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border: none;
+  font-size: 1rem;
+}
+
+.newsletter-form__button {
+  padding: 1rem 2rem;
+}
+
+.newsletter-success {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #27ae60;
+  border-radius: 4px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Pagination
+   ========================================================================== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+}
+
+.pagination-link {
+  padding: 0.75rem 1.25rem;
+  border: 2px solid var(--color-border);
+  transition: var(--transition);
+}
+
+.pagination-link:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+.pagination-link--current {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+/* Mobile Menu Styles
+   ========================================================================== */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 300px;
+  height: 100vh;
+  background-color: var(--color-background);
+  box-shadow: var(--shadow-lg);
+  z-index: 2000;
+  transition: right 0.3s ease;
+}
+
+.mobile-menu.is-open {
+  right: 0;
+}
+
+.mobile-menu__inner {
+  padding: 2rem;
+}
+
+.mobile-menu__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.mobile-nav {
+  list-style: none;
+}
+
+.mobile-nav__item {
+  margin-bottom: 1rem;
+}
+
+.mobile-nav__link {
+  display: block;
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Responsive Styles
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .product-info {
+    position: static;
+  }
+  
+  .brand-story-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .product-title {
+    font-size: 1.5rem;
+  }
+  
+  .newsletter-form__wrapper {
+    flex-direction: column;
+  }
+  
+  .newsletter-form__button {
+    width: 100%;
+  }
+}

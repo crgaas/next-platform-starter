@@ -1,0 +1,140 @@
+<footer class="site-footer" data-section-id="{{ section.id }}">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand Info -->
+      <div class="footer-column footer-column--brand">
+        <h3 class="footer-heading">{{ shop.name }}</h3>
+        <p class="footer-text">{{ section.settings.footer_text }}</p>
+        
+        <!-- Social Links -->
+        {% if section.settings.show_social_links %}
+          <div class="footer-social">
+            {% if section.settings.social_instagram != blank %}
+              <a href="{{ section.settings.social_instagram }}" target="_blank" rel="noopener" class="footer-social__link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.477 2 2 6.477 2 12C2 17.523 6.477 22 12 22C17.523 22 22 17.523 22 12C22 6.477 17.523 2 12 2ZM15.5 8.5C16.328 8.5 17 9.172 17 10V14C17 14.828 16.328 15.5 15.5 15.5H8.5C7.672 15.5 7 14.828 7 14V10C7 9.172 7.672 8.5 8.5 8.5H15.5ZM12 10C10.895 10 10 10.895 10 12C10 13.105 10.895 14 12 14C13.105 14 14 13.105 14 12C14 10.895 13.105 10 12 10Z"/>
+                </svg>
+              </a>
+            {% endif %}
+            {% if section.settings.social_facebook != blank %}
+              <a href="{{ section.settings.social_facebook }}" target="_blank" rel="noopener" class="footer-social__link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.477 2 2 6.477 2 12C2 17.523 6.477 22 12 22C17.523 22 22 17.523 22 12C22 6.477 17.523 2 12 2ZM13 11V9C13 8.447 13.447 8 14 8H15V6H13C11.895 6 11 6.895 11 8V11H9V13H11V18H13V13H15L16 11H13Z"/>
+                </svg>
+              </a>
+            {% endif %}
+            {% if section.settings.social_twitter != blank %}
+              <a href="{{ section.settings.social_twitter }}" target="_blank" rel="noopener" class="footer-social__link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8.29 20C15.837 20 19.965 13.844 19.965 8.507C19.965 8.337 19.965 8.167 19.953 7.999C20.756 7.417 21.449 6.697 22 5.88C21.252 6.216 20.457 6.433 19.644 6.528C20.5 6.018 21.141 5.228 21.447 4.293C20.642 4.77 19.761 5.113 18.842 5.308C17.288 3.647 14.689 3.331 12.772 4.518C11.633 5.22 10.89 6.459 10.89 7.806C10.89 8.161 10.933 8.515 11.018 8.857C7.728 8.685 4.697 7.062 2.646 4.484C1.471 6.451 2.102 9.026 3.96 10.369C3.313 10.349 2.68 10.168 2.112 9.84C2.112 9.863 2.112 9.887 2.112 9.911C2.113 12.003 3.563 13.808 5.571 14.229C4.979 14.39 4.357 14.415 3.753 14.302C4.364 16.092 6.074 17.291 8.003 17.329C6.501 18.517 4.635 19.168 2.711 19.165C2.355 19.165 2 19.142 1.646 19.097C3.597 20.352 5.875 21.003 8.29 21Z"/>
+                </svg>
+              </a>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h4 class="footer-heading">Enlaces rápidos</h4>
+        <ul class="footer-menu">
+          {% for link in linklists[section.settings.footer_menu].links %}
+            <li>
+              <a href="{{ link.url }}" class="footer-menu__link">{{ link.title }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <!-- Info Links -->
+      <div class="footer-column">
+        <h4 class="footer-heading">Información</h4>
+        <ul class="footer-menu">
+          <li><a href="/pages/sobre-nosotros" class="footer-menu__link">Sobre Nosotros</a></li>
+          <li><a href="/pages/envios" class="footer-menu__link">Envíos y Devoluciones</a></li>
+          <li><a href="/pages/contacto" class="footer-menu__link">Contacto</a></li>
+          <li><a href="/pages/faq" class="footer-menu__link">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-column">
+        <h4 class="footer-heading">Newsletter</h4>
+        <p class="footer-text footer-text--small">Suscríbete para recibir ofertas exclusivas</p>
+        {% form 'customer', class: 'footer-newsletter' %}
+          <input type="hidden" name="contact[tags]" value="newsletter">
+          <div class="footer-newsletter__wrapper">
+            <input type="email" 
+                   name="contact[email]" 
+                   placeholder="Tu email" 
+                   class="footer-newsletter__input"
+                   aria-label="Email"
+                   required>
+            <button type="submit" class="footer-newsletter__button">
+              Suscribirse
+            </button>
+          </div>
+        {% endform %}
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        &copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. Todos los derechos reservados.
+      </p>
+      <div class="footer-payment-icons">
+        {% if section.settings.show_payment_icons %}
+          <img src="https://cdn.shopify.com/s/files/1/0070/7032/files/payment-icons.png" alt="Métodos de pago" class="footer-payment">
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "footer_text",
+      "label": "Texto del footer",
+      "default": "Accesorios premium para el hombre moderno. Diseño, calidad y estilo en cada detalle."
+    },
+    {
+      "type": "link_list",
+      "id": "footer_menu",
+      "label": "Menú del footer",
+      "default": "footer"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social_links",
+      "label": "Mostrar redes sociales",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "social_instagram",
+      "label": "Instagram URL"
+    },
+    {
+      "type": "text",
+      "id": "social_facebook",
+      "label": "Facebook URL"
+    },
+    {
+      "type": "text",
+      "id": "social_twitter",
+      "label": "Twitter URL"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_payment_icons",
+      "label": "Mostrar iconos de pago",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

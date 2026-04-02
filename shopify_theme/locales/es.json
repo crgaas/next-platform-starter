@@ -1,0 +1,40 @@
+{
+  "general": {
+    "shop_name": "Laarva",
+    "currency": "EUR",
+    "search": "Buscar",
+    "cart": "Carrito",
+    "continue_shopping": "Continuar comprando",
+    "404": {
+      "title": "Página no encontrada",
+      "subtext": "La página que buscas no existe"
+    }
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "Añadir al carrito",
+      "price": "Precio",
+      "description": "Descripción",
+      "quantity": "Cantidad",
+      "sold_out": "Agotado",
+      "unavailable": "No disponible"
+    }
+  },
+  "cart": {
+    "general": {
+      "title": "Tu carrito",
+      "remove": "Eliminar",
+      "subtotal": "Subtotal",
+      "taxes_and_shipping": "Impuestos y envío calculados al finalizar",
+      "update": "Actualizar carrito",
+      "checkout": "Finalizar compra",
+      "empty": "Tu carrito está vacío"
+    }
+  },
+  "collections": {
+    "general": {
+      "all_collections": "Todas las colecciones",
+      "no_matches": "No se encontraron productos"
+    }
+  }
+}

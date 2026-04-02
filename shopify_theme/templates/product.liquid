@@ -1,0 +1,131 @@
+<div class="product-template" itemscope itemtype="http://schema.org/Product">
+  <meta itemprop="url" content="{{ shop.url }}{{ product.url }}">
+  <meta itemprop="image" content="{{ product.featured_image.src | img_url: 'grande' }}">
+
+  <div class="container">
+    <div class="product-grid">
+      <!-- Product Images -->
+      <div class="product-images">
+        <div class="product-image-main">
+          {% if product.featured_image %}
+            <img src="{{ product.featured_image | img_url: '800x' }}" 
+                 alt="{{ product.featured_image.alt | escape }}"
+                 id="ProductMainImage"
+                 data-product-image>
+          {% endif %}
+        </div>
+        
+        {% if product.images.size > 1 %}
+          <div class="product-image-thumbs">
+            {% for image in product.images %}
+              <div class="product-thumb {% if forloop.first %}active{% endif %}" 
+                   data-product-thumb 
+                   data-image-id="{{ image.id }}">
+                <img src="{{ image | img_url: '150x' }}" alt="{{ image.alt | escape }}">
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- Product Info -->
+      <div class="product-info">
+        <h1 class="product-title" itemprop="name">{{ product.title }}</h1>
+        
+        <div class="product-price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+          <meta itemprop="priceCurrency" content="{{ cart.currency.iso_code }}">
+          <link itemprop="availability" href="http://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}">
+          
+          <span class="price {% if product.compare_at_price > product.price %}price--on-sale{% endif %}" 
+                itemprop="price" 
+                content="{{ product.price | divided_by: 100.00 }}">
+            {{ product.price | money }}
+          </span>
+          
+          {% if product.compare_at_price > product.price %}
+            <span class="price-compare">
+              {{ product.compare_at_price | money }}
+            </span>
+          {% endif %}
+        </div>
+
+        {% if product.description != blank %}
+          <div class="product-description rte" itemprop="description">
+            {{ product.description }}
+          </div>
+        {% endif %}
+
+        <!-- Product Form -->
+        {% form 'product', product, class: 'product-form' %}
+          <select name="id" id="ProductSelect" class="product-select">
+            {% for variant in product.variants %}
+              <option 
+                {% if variant == product.selected_or_first_available_variant %} selected="selected" {% endif %}
+                {% unless variant.available %} disabled="disabled" {% endunless %}
+                value="{{ variant.id }}">
+                {{ variant.title }}
+                {%- if variant.available -%}
+                  - {{ variant.price | money }}
+                {%- else -%}
+                  - {{ 'products.product.sold_out' | t }}
+                {%- endif -%}
+              </option>
+            {% endfor %}
+          </select>
+
+          <div class="product-quantity">
+            <label for="Quantity">{{ 'products.product.quantity' | t }}</label>
+            <input type="number" id="Quantity" name="quantity" value="1" min="1" class="quantity-input">
+          </div>
+
+          <button type="submit" 
+                  name="add" 
+                  class="btn btn-primary btn-add-to-cart"
+                  {% unless product.available %}disabled="disabled"{% endunless %}>
+            {% if product.available %}
+              {{ 'products.product.add_to_cart' | t }}
+            {% else %}
+              {{ 'products.product.sold_out' | t }}
+            {% endif %}
+          </button>
+        {% endform %}
+
+        <!-- Product Features -->
+        <div class="product-features">
+          <div class="product-feature">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 7L12 3L4 7M20 7L12 11M20 7V17L12 21M12 11L4 7M12 11V21M4 7V17L12 21"/>
+            </svg>
+            <span>Envío gratuito en pedidos superiores a 50€</span>
+          </div>
+          <div class="product-feature">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 12L11 14L15 10M21 12C21 16.971 16.971 21 12 21C7.029 21 3 16.971 3 12C3 7.029 7.029 3 12 3C16.971 3 21 7.029 21 12Z"/>
+            </svg>
+            <span>Garantía de 2 años</span>
+          </div>
+          <div class="product-feature">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 10H21M7 15H8M12 15H13M6 6H18C19.105 6 20 6.895 20 8V16C20 17.105 19.105 18 18 18H6C4.895 18 4 17.105 4 16V8C4 6.895 4.895 6 6 6Z"/>
+            </svg>
+            <span>Pago 100% seguro</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    {% if collection and collection.products.size > 1 %}
+      <div class="related-products">
+        <h2 class="section-title">También te puede interesar</h2>
+        <div class="product-grid-wrapper">
+          {% for product in collection.products limit: 4 %}
+            {% unless product.id == product.id %}
+              {% render 'product-card', product: product %}
+            {% endunless %}
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>

@@ -1,0 +1,65 @@
+<div class="newsletter-section" data-section-id="{{ section.id }}">
+  <div class="container">
+    <div class="newsletter-content">
+      <h2 class="newsletter-title">{{ section.settings.title }}</h2>
+      <p class="newsletter-subtitle">{{ section.settings.subtitle }}</p>
+      
+      {% form 'customer', class: 'newsletter-form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <div class="newsletter-form__wrapper">
+          <input type="email" 
+                 name="contact[email]" 
+                 placeholder="{{ section.settings.placeholder }}" 
+                 class="newsletter-form__input"
+                 aria-label="Email"
+                 required>
+          <button type="submit" class="newsletter-form__button btn btn-primary">
+            {{ section.settings.button_text }}
+          </button>
+        </div>
+        {% if form.posted_successfully? %}
+          <div class="newsletter-success">
+            ¡Gracias por suscribirte!
+          </div>
+        {% endif %}
+      {% endform %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Newsletter",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Únete a Nuestra Comunidad"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtítulo",
+      "default": "Recibe ofertas exclusivas y las últimas novedades"
+    },
+    {
+      "type": "text",
+      "id": "placeholder",
+      "label": "Placeholder del input",
+      "default": "Tu email"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Texto del botón",
+      "default": "Suscribirse"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Newsletter"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,77 @@
+<div class="cart-template">
+  <div class="container">
+    <h1 class="cart-title">{{ 'cart.general.title' | t }}</h1>
+
+    {% if cart.item_count > 0 %}
+      <form action="{{ routes.cart_url }}" method="post" class="cart-form">
+        <div class="cart-items">
+          {% for item in cart.items %}
+            <div class="cart-item">
+              <div class="cart-item__image">
+                {% if item.image %}
+                  <img src="{{ item.image | img_url: '200x' }}" alt="{{ item.title }}">
+                {% endif %}
+              </div>
+              
+              <div class="cart-item__details">
+                <h3 class="cart-item__title">
+                  <a href="{{ item.url }}">{{ item.product.title }}</a>
+                </h3>
+                {% unless item.variant.title contains 'Default' %}
+                  <p class="cart-item__variant">{{ item.variant.title }}</p>
+                {% endunless %}
+                <p class="cart-item__price">{{ item.price | money }}</p>
+              </div>
+
+              <div class="cart-item__quantity">
+                <label for="updates_{{ item.key }}">{{ 'products.product.quantity' | t }}</label>
+                <input type="number" 
+                       id="updates_{{ item.key }}" 
+                       name="updates[]" 
+                       value="{{ item.quantity }}" 
+                       min="0" 
+                       class="quantity-input">
+              </div>
+
+              <div class="cart-item__total">
+                <span class="cart-item__total-price">{{ item.line_price | money }}</span>
+              </div>
+
+              <div class="cart-item__remove">
+                <a href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity=0" 
+                   class="cart-item__remove-link">
+                  {{ 'cart.general.remove' | t }}
+                </a>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+
+        <div class="cart-footer">
+          <button type="submit" name="update" class="btn btn-secondary cart-update-btn">
+            {{ 'cart.general.update' | t }}
+          </button>
+
+          <div class="cart-summary">
+            <div class="cart-summary__row">
+              <span>{{ 'cart.general.subtotal' | t }}</span>
+              <span class="cart-summary__price">{{ cart.total_price | money }}</span>
+            </div>
+            <p class="cart-summary__note">{{ 'cart.general.taxes_and_shipping' | t }}</p>
+            
+            <button type="submit" name="checkout" class="btn btn-primary cart-checkout-btn">
+              {{ 'cart.general.checkout' | t }}
+            </button>
+          </div>
+        </div>
+      </form>
+    {% else %}
+      <div class="cart-empty">
+        <p>{{ 'cart.general.empty' | t }}</p>
+        <a href="{{ routes.all_products_collection_url }}" class="btn btn-primary">
+          {{ 'general.continue_shopping' | t }}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</div>

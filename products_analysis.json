@@ -1,0 +1,95 @@
+{
+  "categories": [
+    "GEMELOS",
+    "RELOJES MADERA",
+    "MARKETING",
+    "POLOS CORRECTOS",
+    "CORBATAS",
+    "PACKS CORBATAS",
+    "CINTURONES"
+  ],
+  "brands": [
+    "Charles Flames"
+  ],
+  "total_products": 8,
+  "products": {
+    "CORBATAS_MARKETING": {
+      "images": [
+        "parte2a_8/lote/CORBATAS/MARKETING/IMG_3753.jpg",
+        "parte2a_8/lote/CORBATAS/MARKETING/IMG_3755.jpg",
+        "parte2a_7/lote/CORBATAS/MARKETING/IMG_5117.jpg",
+        "parte2a_6/lote/CORBATAS/MARKETING/IMG_3757.jpg"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "MARKETING"
+    },
+    "CORBATAS_Azul Trenzado Web": {
+      "images": [
+        "parte2a_8/lote/CORBATAS/Azul Trenzado Web/Azul Trenzado.png"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul Trenzado Web"
+    },
+    "CORBATAS_Azul lunares blancos": {
+      "images": [
+        "parte2a_17/lote/CORBATAS/Azul lunares blancos/IMG_4979.jpg",
+        "parte2a_17/lote/CORBATAS/Azul lunares blancos/IMG_4891.jpg",
+        "parte2a_16/lote/CORBATAS/Azul lunares blancos/IMG_4772.jpg"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul lunares blancos"
+    },
+    "CORBATAS_Azul lunares azul claro": {
+      "images": [
+        "parte2a_14/lote/CORBATAS/Azul lunares azul claro/IMG_5063.jpg",
+        "parte2a_15/lote/CORBATAS/Azul lunares azul claro/IMG_4900.jpg",
+        "parte2a_15/lote/CORBATAS/Azul lunares azul claro/IMG_4769.jpg",
+        "parte2a_16/lote/CORBATAS/Azul lunares azul claro/IMG_4975.jpg",
+        "parte2a_13/lote/CORBATAS/Azul lunares azul claro/IMG_4897.jpg"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul lunares azul claro"
+    },
+    "CORBATAS_Azul Rombos web": {
+      "images": [
+        "parte2a_4/lote/CORBATAS/Azul Rombos web/cuadrado2_ml (1).png"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul Rombos web"
+    },
+    "CORBATAS_Azul oscuro puntos grana": {
+      "images": [
+        "parte2a_24/lote/CORBATAS/Azul oscuro puntos grana/IMG_5074.jpg",
+        "parte2a_23/lote/CORBATAS/Azul oscuro puntos grana/IMG_4871.jpg",
+        "parte2a_23/lote/CORBATAS/Azul oscuro puntos grana/IMG_4783.jpg",
+        "parte2a_25/lote/CORBATAS/Azul oscuro puntos grana/IMG_4866.jpg"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul oscuro puntos grana"
+    },
+    "CORBATAS_Azul con lunares rosas": {
+      "images": [
+        "parte2a_9/lote/CORBATAS/Azul con lunares rosas/IMG_5069.jpg",
+        "parte2a_9/lote/CORBATAS/Azul con lunares rosas/Para web/IMG_3773 v2.jpg"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul con lunares rosas"
+    },
+    "CORBATAS_Azul Celexte con cuadrados Blancos": {
+      "images": [
+        "parte2a_25/lote/CORBATAS/Azul Celexte con cuadrados Blancos/web/IMG_4011v2.jpg",
+        "parte2a_25/lote/CORBATAS/Azul Celexte con cuadrados Blancos/web/IMG_4007 v2.jpg"
+      ],
+      "variants": [],
+      "category": "CORBATAS",
+      "name": "Azul Celexte con cuadrados Blancos"
+    }
+  }
+}

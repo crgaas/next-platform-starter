@@ -1,0 +1,76 @@
+<div class="collection-template">
+  <div class="container">
+    <!-- Collection Header -->
+    <div class="collection-header">
+      <h1 class="collection-title">{{ collection.title }}</h1>
+      {% if collection.description != blank %}
+        <div class="collection-description rte">
+          {{ collection.description }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Filters and Sort -->
+    <div class="collection-toolbar">
+      <div class="collection-count">
+        {{ collection.products_count }} {{ 'collections.general.items_with_count' | t: count: collection.products_count }}
+      </div>
+      
+      <div class="collection-sort">
+        <label for="SortBy">{{ 'collections.sorting.title' | t }}</label>
+        <select name="sort_by" id="SortBy" class="collection-sort-select">
+          <option value="manual">Destacados</option>
+          <option value="best-selling">Más vendidos</option>
+          <option value="title-ascending">Alfabéticamente, A-Z</option>
+          <option value="title-descending">Alfabéticamente, Z-A</option>
+          <option value="price-ascending">Precio, menor a mayor</option>
+          <option value="price-descending">Precio, mayor a menor</option>
+          <option value="created-descending">Fecha, nuevo a antiguo</option>
+          <option value="created-ascending">Fecha, antiguo a nuevo</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    {% paginate collection.products by 12 %}
+      {% if collection.products.size > 0 %}
+        <div class="product-grid">
+          {% for product in collection.products %}
+            <div class="product-grid-item">
+              {% render 'product-card', product: product %}
+            </div>
+          {% endfor %}
+        </div>
+
+        <!-- Pagination -->
+        {% if paginate.pages > 1 %}
+          <div class="pagination">
+            {% if paginate.previous %}
+              <a href="{{ paginate.previous.url }}" class="pagination-link">
+                ← Anterior
+              </a>
+            {% endif %}
+
+            {% for part in paginate.parts %}
+              {% if part.is_link %}
+                <a href="{{ part.url }}" class="pagination-link">{{ part.title }}</a>
+              {% else %}
+                <span class="pagination-link pagination-link--current">{{ part.title }}</span>
+              {% endif %}
+            {% endfor %}
+
+            {% if paginate.next %}
+              <a href="{{ paginate.next.url }}" class="pagination-link">
+                Siguiente →
+              </a>
+            {% endif %}
+          </div>
+        {% endif %}
+      {% else %}
+        <div class="collection-empty">
+          <p>{{ 'collections.general.no_matches' | t }}</p>
+        </div>
+      {% endif %}
+    {% endpaginate %}
+  </div>
+</div>
