@@ -45,6 +45,11 @@
     "accessibility": {
       "skip_to_content": "Saltar al contenido",
       "close_modal": "Cerrar modal"
+    },
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "page": "Página {{ page }}"
     }
   },
   "products": {

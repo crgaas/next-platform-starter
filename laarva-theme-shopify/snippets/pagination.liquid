@@ -1,0 +1,108 @@
+{% if paginate.pages > 1 %}
+  <nav class="pagination" role="navigation" aria-label="Paginación">
+    <div class="pagination-wrapper">
+      {% if paginate.previous %}
+        <a href="{{ paginate.previous.url }}" class="pagination-link pagination-link--prev">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10 4L6 8l4 4"/>
+          </svg>
+          <span>{{ 'general.pagination.previous' | t | default: 'Anterior' }}</span>
+        </a>
+      {% else %}
+        <span class="pagination-link pagination-link--prev pagination-link--disabled">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10 4L6 8l4 4"/>
+          </svg>
+          <span>{{ 'general.pagination.previous' | t | default: 'Anterior' }}</span>
+        </span>
+      {% endif %}
+
+      <div class="pagination-pages">
+        {% for part in paginate.parts %}
+          {% if part.is_link %}
+            <a href="{{ part.url }}" class="pagination-link">{{ part.title }}</a>
+          {% else %}
+            {% if part.title == paginate.current_page %}
+              <span class="pagination-link pagination-link--current">{{ part.title }}</span>
+            {% else %}
+              <span class="pagination-link pagination-link--ellipsis">{{ part.title }}</span>
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      {% if paginate.next %}
+        <a href="{{ paginate.next.url }}" class="pagination-link pagination-link--next">
+          <span>{{ 'general.pagination.next' | t | default: 'Siguiente' }}</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 4l4 4-4 4"/>
+          </svg>
+        </a>
+      {% else %}
+        <span class="pagination-link pagination-link--next pagination-link--disabled">
+          <span>{{ 'general.pagination.next' | t | default: 'Siguiente' }}</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 4l4 4-4 4"/>
+          </svg>
+        </span>
+      {% endif %}
+    </div>
+  </nav>
+
+  <style>
+    .pagination {
+      margin: 3rem 0;
+      text-align: center;
+    }
+    .pagination-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .pagination-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1rem;
+      border: 2px solid var(--color-border);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      min-width: 44px;
+      justify-content: center;
+    }
+    .pagination-link:hover:not(.pagination-link--disabled):not(.pagination-link--current) {
+      background-color: var(--color-primary);
+      color: #fff;
+      border-color: var(--color-primary);
+    }
+    .pagination-link--current {
+      background-color: var(--color-primary);
+      color: #fff;
+      border-color: var(--color-primary);
+      font-weight: 600;
+    }
+    .pagination-link--disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .pagination-link--ellipsis {
+      border: none;
+      cursor: default;
+    }
+    .pagination-pages {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 768px) {
+      .pagination-link span {
+        display: none;
+      }
+      .pagination-pages {
+        display: none;
+      }
+    }
+  </style>
+{% endif %}

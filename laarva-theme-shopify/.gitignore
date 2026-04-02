@@ -1,0 +1,13 @@
+# Shopify Theme - Do not modify
+*.log
+.DS_Store
+.env
+.env.local
+node_modules/
+*.zip
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+thumbs.db
