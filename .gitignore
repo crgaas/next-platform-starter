@@ -98,3 +98,7 @@ laarva-shopify-theme-completo.zip
 *.env
 *.env.*
 laarva-shopify-premium-v2.zip
+-e 
+# Environment files
+*.env
+*.env.*
