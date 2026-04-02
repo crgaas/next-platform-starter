@@ -107,3 +107,7 @@ laarva-shopify-premium-v2.zip
 *.env
 *.env.*
 laarva-shopify-github-ready.zip
+-e 
+# Environment files
+*.env
+*.env.*
